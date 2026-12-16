@@ -1,29 +1,18 @@
 # Construction Tools
 
-Small, simple tools for construction students and field folks. I'm a Construction Management student at UF, and I'm building these as I learn.
+A couple of simple tools I'm putting together as a construction management student at UF. Nothing fancy.
 
-## What's here
+## What's in here
 
-| File | What it does |
-| --- | --- |
-| `concrete_calculator.py` | Estimates concrete for a slab in cubic feet, cubic yards and 80 lb bags |
-| `daily-report-template.md` | A fill-in-the-blank daily field report |
+- `concrete_calculator.py` tells you how much concrete you need for a slab, in cubic feet, cubic yards and 80 lb bags.
+- `daily-report-template.md` is a daily field report you can copy and fill in. I wrote a lot of daily field reports as a materials intern at ECS last summer, so I made a simple one.
 
-## How to use the concrete calculator
+## Using the calculator
 
-1. Install Python from [python.org](https://www.python.org/downloads/) (it's free).
-2. Download `concrete_calculator.py` from this page.
-3. Open a terminal in the folder where you saved it and type `python concrete_calculator.py`.
-4. Answer the questions. It does the math for you.
+You'll need Python, which is free at [python.org](https://www.python.org/downloads/). Download the file, open a terminal in that folder, and type `python concrete_calculator.py`. It asks for length, width and thickness, then does the math.
 
-## How to use the daily report template
+## Ideas
 
-Open `daily-report-template.md`, copy it, and fill in the blanks for your day on site.
+If there's a tool that would help you on site or in class, open an Issue and let me know.
 
-## Suggest a tool
-
-Click the **Issues** tab, then **New issue**, and tell me what tool would help you. No coding needed.
-
-## Note
-
-These are quick estimates for learning. Always check numbers against the plans and specs.
+These are quick estimates, so always check them against the plans.
